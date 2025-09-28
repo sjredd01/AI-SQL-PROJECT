@@ -1,0 +1,2 @@
+openai>=1.0.0
+# Add other runtime dependencies below as needed
